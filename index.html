@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Creations | Handmade Gifts, Bouquets, Crochet &amp; Bespoke Hampers</title>
+
+  <!-- SEO & Open Graph Metadata -->
+  <meta
+    name="description"
+    content="Cozy Creations is a minimal handmade gift boutique crafting dried flower bouquets, crochet gifts, satin ribbon roses, personalised photo frames, chocolate bouquets, and custom gift hampers across India."
+  />
+  <meta
+    name="keywords"
+    content="Cozy Creations, handmade gifts India, crochet gifts, satin ribbon flowers, chocolate bouquets, personalised photo frames, custom gift hampers, wedding gifts, birthday gifts"
+  />
+  <meta property="og:title" content="Cozy Creations | Little Things, Handmade with Love" />
+  <meta
+    property="og:description"
+    content="Thoughtful gifts, crafted by hand and made to create beautiful memories. Explore small-batch handmade bouquets, crochet keepsakes, and custom hampers."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Minimal Botanical Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='17' fill='%23FCF9F5' stroke='%233B2E26' stroke-width='1.5'/%3E%3Cpath d='M18 8C15 13 13 16 13 20c0 3 2.2 5 5 5s5-2 5-5c0-4-2-7-5-12z' fill='%23EED4D0' stroke='%233B2E26' stroke-width='1.3'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS with Custom Cozy Pastel Boutique Theme -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: "#FCF9F5",
+            cream: "#F6EFE7",
+            beige: "#EADFD3",
+            blush: "#EED4D0",
+            "blush-deep": "#D49E96",
+            sage: "#D7E0D3",
+            "sage-deep": "#7F9479",
+            cocoa: "#3B2E26",
+            "cocoa-mid": "#6D594D",
+            "cocoa-soft": "#968174"
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+            sans: ['"Plus Jakarta Sans"', "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 12px 32px rgba(59, 46, 38, 0.06)",
+            hover: "0 18px 40px rgba(59, 46, 38, 0.11)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-ivory text-cocoa font-sans antialiased">
+  <div id="root"></div>
+
+  <!-- React 18 UMD -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+  <!-- Cozy Creations Application Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
